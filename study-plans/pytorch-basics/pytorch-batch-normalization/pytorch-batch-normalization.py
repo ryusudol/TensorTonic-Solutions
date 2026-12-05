@@ -1,0 +1,6 @@
+import torch
+
+def batch_norm(X: torch.Tensor, gamma: torch.Tensor, beta: torch.Tensor, eps: float = 1e-5) -> torch.Tensor:
+    mu = X.mean(dim=0)
+    var = X.var(dim=0, correction=0)
+    return gamma * (X - mu) / (var + eps).sqrt() + beta
