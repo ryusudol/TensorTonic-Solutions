@@ -1,0 +1,1 @@
+`Tensor.max(dim=...)` returns a tuple -&gt; extract the value using `.values`
