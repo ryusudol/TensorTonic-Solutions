@@ -12,16 +12,16 @@ def train_with_early_stopping(
 ) -> dict:
     train_losses, val_losses = [], []
     best_val_loss = float("inf")
-    patience_counter = 0
-    
+    patience_cnt = 0
+
     for i in range(1, max_epochs + 1):
         # Training pass
         model.train()
         total_train_loss = 0.0
         for inputs, targets in train_loader:
             optimizer.zero_grad()
-            pred = model(inputs)
-            loss = criterion(pred, targets)
+            outputs = model(inputs)
+            loss = criterion(outputs, targets)
             loss.backward()
             optimizer.step()
             total_train_loss += loss.item()
@@ -32,17 +32,17 @@ def train_with_early_stopping(
         total_val_loss = 0.0
         with torch.no_grad():
             for inputs, targets in val_loader:
-                pred = model(inputs)
-                loss = criterion(pred, targets)
+                outputs = model(inputs)
+                loss = criterion(outputs, targets)
                 total_val_loss += loss.item()
         val_losses.append(total_val_loss / len(val_loader))
-
+    
         if val_losses[-1] < best_val_loss:
             best_val_loss = val_losses[-1]
-            patience_counter = 0
+            patience_cnt = 0
         else:
-            patience_counter += 1
-            if patience_counter == patience:
+            patience_cnt += 1
+            if patience_cnt == patience:
                 return {
                     "train_losses": train_losses,
                     "val_losses": val_losses,
