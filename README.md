@@ -87,6 +87,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
 | Compute 3D Vector Norm | Compute the Euclidean norm of a 3D vector from the square root of summed squared coordinates. | https://www.tensortonic.com/problems/vector-norm-3d |
 | Frame Energy in Decibels |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-energy |
+| Precision, Recall and F1 per Frame |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1 |
 | Loudness Threshold with a Hangover |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-hangover-detector |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/suhyeon_yu_2789)
