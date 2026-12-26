@@ -34,23 +34,12 @@ class SimpleTokenizer:
         """
         Returns token IDs for the input text.
         """
-        res = []
-        for t in text.split():
-            t = t.lower()
-            if t in self.word_to_id:
-                res.append(self.word_to_id[t])
-            else:
-                res.append(self.word_to_id[self.unk_token])
-        return res
+        words = text.lower().split()
+        unk_id = self.word_to_id[self.unk_token]
+        return [self.word_to_id.get(w, unk_id) for w in words]
 
     def decode(self, ids: list[int]) -> str:
         """
         Returns the decoded, space-separated text.
         """
-        res = []
-        for id in ids:
-            if id in self.id_to_word:
-                res.append(self.id_to_word[id])
-            else:
-                res.append(self.unk_token)
-        return " ".join(res).strip()
+        return " ".join(self.id_to_word.get(id, self.unk_token) for id in ids).strip()
