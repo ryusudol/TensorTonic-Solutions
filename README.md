@@ -89,6 +89,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Frame Energy in Decibels |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-energy |
 | Precision, Recall and F1 per Frame |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1 |
 | Loudness Threshold with a Hangover |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-hangover-detector |
+| Embedding Layer | Create PyTorch token embeddings and scale each lookup by the square root of the Transformer model dimension. | https://www.tensortonic.com/research/transformer/transformers-embedding |
 | Tokenization | Build a word-level Transformer tokenizer with fixed special-token IDs, sorted vocabulary entries, encoding, and decoding. | https://www.tensortonic.com/research/transformer/transformers-tokenization |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/suhyeon_yu_2789)
